@@ -1,0 +1,302 @@
+{
+  "users": [
+    {
+      "_id": "5a3aae91-77cd-455e-be5d-9452fb798c65",
+      "name": "Priya Sharma",
+      "email": "manager@demo.com",
+      "password": "$2b$10$/K8Fs371QOxgJBG3iRNEyuR9i8489J8JXMAhwczTf5czU0OoaW/YS",
+      "role": "manager"
+    },
+    {
+      "_id": "user-emp-001",
+      "name": "Rahul Verma",
+      "email": "employee@demo.com",
+      "password": "$2b$10$JWXuFFz0unFdXekq33CR4.rZ5IIVYd08FAAxdb8j.AJBXg3Mqo97a",
+      "role": "employee"
+    },
+    {
+      "_id": "user-emp-002",
+      "name": "Anjali Mehta",
+      "email": "anjali@demo.com",
+      "password": "$2b$10$JWXuFFz0unFdXekq33CR4.rZ5IIVYd08FAAxdb8j.AJBXg3Mqo97a",
+      "role": "employee"
+    }
+  ],
+  "expenses": [
+    {
+      "_id": "exp-001",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Flight to Bangalore – Product Summit",
+      "amount": 8450,
+      "category": "Travel",
+      "status": "Approved",
+      "date": "2026-03-22",
+      "createdAt": "2026-03-22T07:00:00.000Z"
+    },
+    {
+      "_id": "exp-002",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Team Dinner at Taj Restaurant",
+      "amount": 4200,
+      "category": "Meals",
+      "status": "Approved",
+      "date": "2026-03-21",
+      "createdAt": "2026-03-21T13:00:00.000Z"
+    },
+    {
+      "_id": "exp-003",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Jira Cloud Subscription (Q1)",
+      "amount": 1650,
+      "category": "Software",
+      "status": "Pending",
+      "date": "2026-03-20",
+      "createdAt": "2026-03-20T09:30:00.000Z"
+    },
+    {
+      "_id": "exp-016",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Flight to Chennai – Design Sprint",
+      "amount": 6800,
+      "category": "Travel",
+      "status": "Approved",
+      "date": "2026-03-20",
+      "createdAt": "2026-03-20T08:00:00.000Z"
+    },
+    {
+      "_id": "exp-004",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Office Stationery & Supplies",
+      "amount": 980,
+      "category": "Supplies",
+      "status": "Pending",
+      "date": "2026-03-19",
+      "createdAt": "2026-03-19T11:00:00.000Z"
+    },
+    {
+      "_id": "exp-005",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Ola Cab – Client Site Visit",
+      "amount": 650,
+      "category": "Travel",
+      "status": "Rejected",
+      "date": "2026-03-18",
+      "createdAt": "2026-03-18T16:00:00.000Z"
+    },
+    {
+      "_id": "exp-017",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Notion Team Plan (Monthly)",
+      "amount": 950,
+      "category": "Software",
+      "status": "Approved",
+      "date": "2026-03-18",
+      "createdAt": "2026-03-18T10:00:00.000Z"
+    },
+    {
+      "_id": "exp-006",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Client Lunch – Oberoi Coffee Shop",
+      "amount": 2750,
+      "category": "Meals",
+      "status": "Approved",
+      "date": "2026-03-17",
+      "createdAt": "2026-03-17T13:00:00.000Z"
+    },
+    {
+      "_id": "exp-007",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "GitHub Copilot Business (Annual)",
+      "amount": 830,
+      "category": "Software",
+      "status": "Approved",
+      "date": "2026-03-16",
+      "createdAt": "2026-03-16T10:00:00.000Z"
+    },
+    {
+      "_id": "exp-018",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Business Lunch – ITC Grand",
+      "amount": 3600,
+      "category": "Meals",
+      "status": "Pending",
+      "date": "2026-03-16",
+      "createdAt": "2026-03-16T13:30:00.000Z"
+    },
+    {
+      "_id": "exp-008",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Hotel Stay – Mumbai (3 nights)",
+      "amount": 12600,
+      "category": "Travel",
+      "status": "Approved",
+      "date": "2026-03-14",
+      "createdAt": "2026-03-14T12:00:00.000Z"
+    },
+    {
+      "_id": "exp-019",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Whiteboard Markers & Flip Charts",
+      "amount": 560,
+      "category": "Supplies",
+      "status": "Approved",
+      "date": "2026-03-14",
+      "createdAt": "2026-03-14T09:00:00.000Z"
+    },
+    {
+      "_id": "exp-009",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "HP LaserJet Toner Cartridges",
+      "amount": 1860,
+      "category": "Supplies",
+      "status": "Rejected",
+      "date": "2026-03-12",
+      "createdAt": "2026-03-12T09:00:00.000Z"
+    },
+    {
+      "_id": "exp-020",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Ahmedabad International Tech Expo",
+      "amount": 4500,
+      "category": "Other",
+      "status": "Rejected",
+      "date": "2026-03-12",
+      "createdAt": "2026-03-12T09:00:00.000Z"
+    },
+    {
+      "_id": "exp-010",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Figma Professional Plan",
+      "amount": 1200,
+      "category": "Software",
+      "status": "Approved",
+      "date": "2026-03-10",
+      "createdAt": "2026-03-10T10:00:00.000Z"
+    },
+    {
+      "_id": "exp-021",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Hotel – Hyderabad Marriott (2 nights)",
+      "amount": 9800,
+      "category": "Travel",
+      "status": "Approved",
+      "date": "2026-03-10",
+      "createdAt": "2026-03-10T12:00:00.000Z"
+    },
+    {
+      "_id": "exp-011",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "AWS re:Invent Conference Pass",
+      "amount": 15500,
+      "category": "Other",
+      "status": "Pending",
+      "date": "2026-03-08",
+      "createdAt": "2026-03-08T08:00:00.000Z"
+    },
+    {
+      "_id": "exp-022",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Adobe XD Premium (Annual)",
+      "amount": 2100,
+      "category": "Software",
+      "status": "Pending",
+      "date": "2026-03-08",
+      "createdAt": "2026-03-08T10:00:00.000Z"
+    },
+    {
+      "_id": "exp-012",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Ergonomic Chair – WFH Setup",
+      "amount": 8200,
+      "category": "Supplies",
+      "status": "Approved",
+      "date": "2026-03-06",
+      "createdAt": "2026-03-06T11:00:00.000Z"
+    },
+    {
+      "_id": "exp-023",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Desk Organizer & Accessories Set",
+      "amount": 780,
+      "category": "Supplies",
+      "status": "Approved",
+      "date": "2026-03-06",
+      "createdAt": "2026-03-06T11:00:00.000Z"
+    },
+    {
+      "_id": "exp-013",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Train – Delhi to Pune (AC 1st Class)",
+      "amount": 3250,
+      "category": "Travel",
+      "status": "Approved",
+      "date": "2026-03-04",
+      "createdAt": "2026-03-04T06:00:00.000Z"
+    },
+    {
+      "_id": "exp-014",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Slack Business+ Plan (Annual)",
+      "amount": 5400,
+      "category": "Software",
+      "status": "Pending",
+      "date": "2026-03-02",
+      "createdAt": "2026-03-02T09:00:00.000Z"
+    },
+    {
+      "_id": "exp-024",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Rapido Bike – Office Commute (Monthly)",
+      "amount": 1200,
+      "category": "Travel",
+      "status": "Rejected",
+      "date": "2026-03-02",
+      "createdAt": "2026-03-02T08:00:00.000Z"
+    },
+    {
+      "_id": "exp-025",
+      "userId": "user-emp-002",
+      "userName": "Anjali Mehta",
+      "title": "Team Offsite – Food & Logistics",
+      "amount": 7200,
+      "category": "Other",
+      "status": "Approved",
+      "date": "2026-02-28",
+      "createdAt": "2026-02-28T09:00:00.000Z"
+    },
+    {
+      "_id": "exp-015",
+      "userId": "user-emp-001",
+      "userName": "Rahul Verma",
+      "title": "Client Workshop Snacks & Tea",
+      "amount": 1100,
+      "category": "Meals",
+      "status": "Approved",
+      "date": "2026-02-26",
+      "createdAt": "2026-02-26T10:00:00.000Z"
+    }
+  ]
+}
