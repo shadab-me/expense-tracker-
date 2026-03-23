@@ -9,24 +9,8 @@ require('./config/db');
 
 const app = express();
 
-// Allow requests from any frontend (Vercel URL or localhost in dev)
-const allowedOrigins = [
-    'http://localhost:5173',
-    'http://localhost:4173',
-    process.env.FRONTEND_URL, // Set this in Render dashboard: your Vercel URL
-].filter(Boolean);
-
-app.use(cors({
-    origin: (origin, callback) => {
-        // Allow requests with no origin (mobile apps, curl) or allowed origins
-        if (!origin || allowedOrigins.includes(origin) || process.env.NODE_ENV !== 'production') {
-            callback(null, true);
-        } else {
-            callback(new Error('Not allowed by CORS'));
-        }
-    },
-    credentials: true,
-}));
+// Allow all origins — open CORS for demo app
+app.use(cors({ origin: true, credentials: true }));
 
 app.use(express.json());
 
